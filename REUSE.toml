@@ -1,0 +1,25 @@
+version = 1
+SPDX-PackageName = "Ink Air Plus"
+SPDX-PackageSupplier = "Navid (https://github.com/NavidArd)"
+SPDX-PackageDownloadLocation = "https://github.com/NavidArd/inkair-plus"
+
+# Firmware: PolyForm Noncommercial 1.0.0
+[[annotations]]
+path = "firmware/**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Navid (https://github.com/NavidArd)"
+SPDX-License-Identifier = "PolyForm-Noncommercial-1.0.0"
+
+# Barlow font files: SIL Open Font License 1.1, by their own authors
+[[annotations]]
+path = ["firmware/assets/*.ttf", "firmware/assets/OFL.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "2017 The Barlow Project Authors (https://github.com/jpt/barlow)"
+SPDX-License-Identifier = "OFL-1.1"
+
+# CAD, print files, documentation and images: CC BY-NC-SA 4.0
+[[annotations]]
+path = ["cad/**", "print/**", "docs/**", "README.md", "CONTRIBUTING.md", "LICENSE", "REUSE.toml", ".gitignore"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Navid (https://github.com/NavidArd)"
+SPDX-License-Identifier = "CC-BY-NC-SA-4.0"

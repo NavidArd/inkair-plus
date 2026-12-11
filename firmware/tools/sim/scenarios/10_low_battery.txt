@@ -1,0 +1,6 @@
+# Battery nearly empty at a scheduled reading: message screen, no light, long sleep.
+usb 0
+batt 3250
+clock 12:00
+at 2 power
+end 600

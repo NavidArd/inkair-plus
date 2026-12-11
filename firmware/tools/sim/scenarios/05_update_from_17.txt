@@ -1,0 +1,16 @@
+# The flash still holds what firmware 1.7 wrote: 10-minute interval, alert at 1200, beeper off, temperature offset 2.7,
+# two hours of CO2 history. All of it must survive, and the CO2 graph must still be there.
+from17
+usb 0
+clock 16:00
+co2 0 830 1300 900
+pm 0 6
+at 2 power
+at 20 right
+at 22 right
+at 24 right
+at 26 press
+at 28 left
+at 29 left
+at 30 press
+end 1400

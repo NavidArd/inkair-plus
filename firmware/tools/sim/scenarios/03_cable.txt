@@ -1,0 +1,10 @@
+# Plugged into the cable. The light comes on after the first sleep, follows the verdict from green to amber
+# to red and back, and goes dark when the cable is pulled. Dial flick at 700 s wakes it from its sleep.
+usb 0
+clock 14:00
+co2 0 650 600 700 1500 1500 2400 1500 3300 800
+pm 0 4 1500 8 1800 60 2400 20 3000 6
+at 1 plug
+at 700 right
+at 3700 unplug
+end 4400

@@ -1,0 +1,6 @@
+# On the cable through the night: the light goes dark at 23:00 and comes back at 07:00.
+usb 1
+clock 22:30
+co2 0 900 36000 950
+pm 0 6
+end 32400

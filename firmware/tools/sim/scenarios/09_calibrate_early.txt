@@ -1,0 +1,21 @@
+# Opens Calibrate and starts it while the particle fan is still counting down, then cancels after a few seconds.
+usb 0
+clock 12:00
+co2 0 450
+pm 0 3
+at 2 power
+at 4 press
+at 5 left
+at 5.4 left
+at 5.8 left
+at 6.2 left
+at 6.6 left
+at 7 press
+at 8.5 press
+at 20 right
+at 22 left
+at 23 press
+at 24 left
+at 25 left
+at 26 press
+end 700

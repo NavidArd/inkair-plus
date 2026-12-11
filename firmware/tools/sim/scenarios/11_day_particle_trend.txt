@@ -1,0 +1,8 @@
+# A day on the cable, left on the 24-hour particle page. The chip restarts before every sleep on the cable, so
+# every frame is drawn from the history read back from flash.
+usb 1
+clock 08:00
+co2 0 600 28800 1300 57600 700 86400 600
+pm 0 4 30000 5 32000 70 36000 10 60000 6 61000 30 63000 5 86400 5
+at 20 left
+end 87000

@@ -1,0 +1,17 @@
+# On the cable. Open Settings > Online, open the set-up page, cancel it, go back. (The simulator has no radio.)
+usb 1
+batt 4100
+clock 10:00
+co2 0 800 600 900
+pm 0 6 600 8
+at 2 power
+at 22 press
+at 24 left
+at 25 left
+at 26 left
+at 28 press
+at 31 press
+at 45 press
+at 48 right
+at 49 right
+at 51 press

@@ -1,0 +1,14 @@
+# Flashed before the particle sensor arrives: it must behave like the plain Ink Air. The sensor is connected at 1000 s.
+usb 0
+sps 0
+clock 10:00
+co2 0 600 1800 900
+pm 0 11
+at 2 power
+at 20 press
+at 22 left
+at 23 left
+at 24 left
+at 25 press
+at 1000 sps_on
+end 1900

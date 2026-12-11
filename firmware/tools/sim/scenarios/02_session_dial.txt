@@ -1,0 +1,45 @@
+# On battery. Wake it, wait for the reading, turn through all five pages, open Settings, set the light,
+# clean the fan, go back, leave it on the particles page. Then two scheduled readings.
+usb 0
+batt 3950
+clock 21:40
+co2 0 1150 600 1250
+pm 0 9 600 14
+at 2 power
+at 22 right
+at 24 right
+at 26 right
+at 28 right
+at 30 right
+at 32 left
+at 34 press
+at 36 right
+at 38 press
+at 40 right
+at 42 press
+at 44 right
+at 45 right
+at 46 left
+at 48 press
+at 50 left
+at 52 press
+at 54 right
+at 55 right
+at 56 right
+at 57 right
+at 58 right
+at 59 right
+at 60 press
+at 75 left
+at 76 left
+at 77 left
+at 78 left
+at 79 left
+at 80 left
+at 81 left
+at 82 left
+at 83 press
+at 85 right
+at 86 right
+at 88 power
+end 760

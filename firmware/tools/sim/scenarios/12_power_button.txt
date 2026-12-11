@@ -1,0 +1,20 @@
+# The power button, pressed the way an impatient person presses it. On battery.
+#  100 s: one click, then leave it alone: wakes, shows the page, sleeps after 30 s idle.
+#  ~380 s: click in the middle of the scheduled reading: must end up in a session, not be lost.
+#  800 s: click, and click again 4 s later because nothing seemed to happen: must stay awake.
+# 1000 s: three clicks 1.5 s apart: must stay awake.
+# 1200 s: click to wake, then hold the button for 1.5 s at 1210 s: goes to sleep.
+usb 0
+clock 10:00
+co2 0 700
+pm 0 6
+at 100 power
+at 380 power
+at 800 power
+at 804 power
+at 1000 power
+at 1001.5 power
+at 1003 power
+at 1200 power
+at 1210 hold
+end 1300

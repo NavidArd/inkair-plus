@@ -1,0 +1,8 @@
+# On battery, both sensors. Power key at 2 s, then left alone for half an hour.
+usb 0
+batt 3950
+clock 08:00
+co2 0 700 900 760 1800 820
+pm 0 5 1800 7
+at 2 power
+end 1900

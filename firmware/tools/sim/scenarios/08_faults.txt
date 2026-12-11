@@ -1,0 +1,7 @@
+# The CO2 unit is unplugged at 100 s: the next reading must show the message screen and stop the particle fan.
+# Plugged... it stays unplugged; the particle sensor alone is not recorded.
+usb 0
+clock 12:00
+at 2 power
+at 100 scd_off
+end 1000

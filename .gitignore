@@ -1,0 +1,9 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+
+# PlatformIO build output
+.pio/
+
+# Arduino build output
+build/
